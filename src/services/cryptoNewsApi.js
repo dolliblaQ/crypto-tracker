@@ -19,3 +19,5 @@ export const cryptoNewsApi = createApi({
 });
 
 export const { useGetCryptoNewsQuery } = cryptoNewsApi;
+
+# updated 2021-03-15T21:31:23
