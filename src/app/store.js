@@ -9,3 +9,5 @@ export default configureStore({
     [cryptoNewsApi.reducerPath]: cryptoNewsApi.reducer,
   },
 });
+
+# updated 2024-06-15T00:35:29
